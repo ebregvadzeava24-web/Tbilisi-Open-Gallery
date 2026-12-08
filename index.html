@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tbilisi: The Open Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+    <!-- INTRO -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <p class="eyebrow">AN INTERACTIVE CITY STORY</p>
+            <h1>TBILISI:<br>THE OPEN GALLERY</h1>
+            <p class="hero-subtitle">
+                Exploring the streets, walls and stories of Tbilisi.
+            </p>
+            <span class="scroll-text">SCROLL TO EXPLORE ↓</span>
+        </div>
+    </section>
+
+    <!-- SLIDESHOW -->
+    <section class="slideshow" id="slideshow">
+        <div class="slide">
+            <img src="images/street1.jpeg" alt="Tbilisi street art">
+            <div class="slide-info">
+                <span>01 / STREET CULTURE</span>
+                <h2>The city speaks</h2>
+                <p>Every wall has a story to tell.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/street2.jpeg" alt="Urban mural in Tbilisi">
+            <div class="slide-info">
+                <span>02 / VISUAL IDENTITY</span>
+                <h2>Beyond the walls</h2>
+                <p>Art transforms ordinary urban spaces.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/street3.jpeg" alt="Street graffiti">
+            <div class="slide-info">
+                <span>03 / EXPRESSION</span>
+                <h2>Voices of the streets</h2>
+                <p>A form of expression and urban identity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline-section" id="timeline">
+        <div class="section-heading">
+            <span>THE EVOLUTION</span>
+            <h2>A city through time</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="year">1990s</span>
+                <div class="timeline-content">
+                    <h3>The beginning</h3>
+                    <p>Urban visual expression begins appearing
+                    in the changing city.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="year">2000s</span>
+                <div class="timeline-content">
+                    <h3>New voices</h3>
+                    <p>Graffiti and independent artistic
+                    expression become more visible.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="year">2010s</span>
+                <div class="timeline-content">
+                    <h3>Urban transformation</h3>
+                    <p>Murals and street art become an
+                    increasingly visible part of urban culture.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="year">TODAY</span>
+                <div class="timeline-content">
+                    <h3>The open gallery</h3>
+                    <p>Tbilisi continues to develop its own
+                    visual language.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE MAP -->
+    <section class="map-section" id="map-section">
+        <div class="map-heading">
+            <span>EXPLORE THE CITY</span>
+            <h2>Art is everywhere</h2>
+            <p>Discover the visual stories of Tbilisi.</p>
+        </div>
+
+        <div id="map"></div>
+    </section>
+
+    <!-- OUTRO -->
+    <section class="outro">
+        <div class="outro-content">
+            <p>THE CITY IS OUR CANVAS</p>
+            <h2>Look closer.<br>See differently.</h2>
+            <a href="#hero">BACK TO TOP ↑</a>
+        </div>
+    </section>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
